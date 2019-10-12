@@ -29,7 +29,7 @@ Modding probably doesn't change much from here on, file-wise so in the future yo
 
 **Q: In my custom map I only have a floating camera view, no skating**  
 
-a) Make sure you didn't copy the "Data" with your custom map
+a) Make sure you didn't copy the "Data" with your custom map  
 b) Make sure you replaced the gamemode correctly as described in [this video](https://youtu.be/mw4ft-dIC7c).
 
 
