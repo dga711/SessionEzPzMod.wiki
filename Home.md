@@ -11,6 +11,7 @@ There are currently ways of modding the game:
 
 If you are not very experienced with UE and Modding I would always recommend to just use [MapSwitcher](https://github.com/rodriada000/SessionMapSwitcher/releases), it will also patch your game with EzPz.
 
+
 **Q: My game was unpacked before and now custom assets don't work**  
 
 You should cleanup or reinstall the game. It doesn't work very well and is also bad for performance to try to use EzPz-method with an unpacked game.  
@@ -25,9 +26,11 @@ You should cleanup or reinstall the game. It doesn't work very well and is also 
 
 Modding probably doesn't change much from here on, file-wise so in the future you should not have to something like this anymore.
 
+
 **Q: In my custom map I only have a floating camera view, no skating**  
 
 a) Make sure you didn't copy the "Data" with your custom map
 b) Make sure you replaced the gamemode correctly as described in [this video](https://youtu.be/mw4ft-dIC7c).
+
 
 **Q: ..** 
