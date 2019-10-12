@@ -11,6 +11,7 @@ There are currently ways of modding the game:
 
 If you are not very experienced with UE and Modding I would always recommend to just use [MapSwitcher](https://github.com/rodriada000/SessionMapSwitcher/releases), it will also patch your game with EzPz.
   
+  
 **Q: My game was unpacked before and now custom assets don't work**  
 
 You should cleanup or reinstall the game. It doesn't work very well and is also bad for performance to try to use EzPz-method with an unpacked game.  
