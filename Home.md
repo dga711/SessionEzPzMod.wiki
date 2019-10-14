@@ -6,7 +6,7 @@ This page should give some information and answers to questions and problem peop
 **Q: How can I mod the game?**  
 
 There are currently two ways of modding the game:
-* The old way. Unpacking the pak files as describe in [this video](https://youtu.be/mw4ft-dIC7c). This is best supported by using the version [1.6.2 of MapSwitcher by rodriada000](https://github.com/rodriada000/SessionMapSwitcher/releases/tag/v1.6.2). If you are actively creating mods yourself, this could be your preferred method. Or do it in an extra installation (just copy the game's folder)
+* The old way. Unpacking the pak files as describe in [this video](https://youtu.be/mw4ft-dIC7c). This is best supported by using the version [1.6.2 of MapSwitcher by rodriada000](https://github.com/rodriada000/SessionMapSwitcher/releases/tag/v1.6.2). If you are actively creating mods yourself, this could be your preferred method. Better do it in an extra installation (just copy the game's folder somewhere else)
 * Recommended way is to use EzPz patch which works without unpacking all of the game's content. As describe in [this video](https://www.youtube.com/watch?v=vQXdg9g0M8Y). This is supported by versions of [MapSwitcher](https://github.com/rodriada000/SessionMapSwitcher/releases) higher than 2.0.
 
 If you are not very experienced with UE and Modding I would always recommend to just use [MapSwitcher](https://github.com/rodriada000/SessionMapSwitcher/releases), it will also patch your game with EzPz.
